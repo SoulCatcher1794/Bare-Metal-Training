@@ -34,6 +34,8 @@ target_sources(${PROJECT_NAME} PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}/Src/gpio.c
   ${CMAKE_CURRENT_SOURCE_DIR}/Src/tim.c
   ${CMAKE_CURRENT_SOURCE_DIR}/Src/systick.c
+  ${CMAKE_CURRENT_SOURCE_DIR}/Src/uart.c
+  ${CMAKE_CURRENT_SOURCE_DIR}/Src/adc.c
 )
 
 # Add include directories
