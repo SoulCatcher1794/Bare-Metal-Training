@@ -34,8 +34,7 @@ void button_init(void){
 	// Enable clock access to GPIOA
 	RCC->AHB1ENR |= GPIOAEN;
 	// Set PA0 as an input pin
-	GPIOA->MODER &= ~(1UL << 0);
-	GPIOA->MODER &= ~(1UL << 1);
+	GPIOA->MODER &= ~(3UL << 0); 
 }
 
 bool get_btn_state(void){
